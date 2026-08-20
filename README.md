@@ -1,0 +1,11 @@
+# dsh-route-plan · 路线规划
+
+## 工具
+
+- `route_plan`：路线规划：按参数返回徒步登山方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-route-plan
+```
